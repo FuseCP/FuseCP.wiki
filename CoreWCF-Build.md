@@ -3,9 +3,11 @@
 Alot of the build instructions are covered in [SolidCP Forum Post](https://solidcp.com/forum/question/linux-port-of-solidcp/#post-10309)
 
 Requirements:
-VisualStudio
-C++ Redistributable 2013
-SQL installed (with an default instance with no name but can be express)
+
+* VisualStudio
+* C++ Redistributable 2013
+* SQL installed (with an default instance with no name but can be express)
+* WSL (See below on how to setup)
 
 ## Create a copy of the code
 
