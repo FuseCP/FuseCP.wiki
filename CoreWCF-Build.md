@@ -8,6 +8,7 @@ Requirements:
 * C++ Redistributable 2013
 * SQL installed (with an default instance with no name but can be express)
 * WSL (See below on how to setup)
+* Dotnet EF (dotnet tool install --global dotnet-ef) for DB Migrations
 
 ## Create a copy of the code
 
